@@ -58,8 +58,10 @@ async function runClaudeCode(prompt: string) {
       env: {
         ...process.env,
         // Pass necessary environment variables
-        ANTHROPIC_API_KEY: process.env.ANTHROPIC_API_KEY,
-        CLAUDE_CODE_OAUTH_TOKEN: process.env.CLAUDE_CODE_OAUTH_TOKEN,
+        CLAUDE_CODE_USE_BEDROCK: 1,
+        AWS_REGION: process.env.AWS_REGION,
+        AWS_BEARER_TOKEN_BEDROCK: process.env.AWS_BEARER_TOKEN_BEDROCK,
+        ANTHROPIC_MODEL: process.env.ANTHROPIC_MODEL
       },
     });
 
